@@ -142,7 +142,7 @@ public class Person
     }
     
     /**
-     * a Deep clone, creates a duplicate object using new memory
+     * A clone, creates a duplicate object using new memory
      *
      * @return a "clone" of the object using new memory
      */

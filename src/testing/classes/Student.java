@@ -154,13 +154,16 @@ public class Student extends Person
     }
     
     /**
-     * a Deep clone, creates a duplicate object using new memory
+     * A Deeper clone, creates a duplicate object using new memory
      *
      * @return a "clone" of the object using new memory
      */
     @Override
     public Student clone() {
-        return this;
+        // This we be a little "deeper" clone by creating new memory (or a 
+        // "new Student object) with that new memory
+        Student that = new Student();
+        return that;
     }
 
 }
