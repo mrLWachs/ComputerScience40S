@@ -256,15 +256,25 @@ public class AdvancedClassesTest
         // teacher1.students[4] = new Student("s", 0, "s", 0);        
         if (teacher1.equals(teacher2)) System.out.println("Teachers ARE equal");
         else                           System.out.println("Teachers NOT equal");
-                                  
+                     
+        // Now we will also over-ride the "clone" method in the 3 classes...        
+        // Object clone1 = object1.clone();        
+        // We cannot call the "clone" method directly from the "Object" class
+        // (but we can "over-ride" the clone() method in all sub-classes)...  
+        Person  clone1 = person1.clone();
+        Student clone2 = student1.clone();
+        Teacher clone3 = teacher1.clone();
         
+        System.out.println("Person   : " + person1.toString());
+        System.out.println("Clone   1: " + clone1.toString());
+        System.out.println("Student  : " + student1.toString());
+        System.out.println("Clone   2: " + clone2.toString());
+        System.out.println("Teacher  : " + teacher1.toString());
+        System.out.println("Clone   3: " + clone3.toString());
         
-        
-        
-        
-        
-        
-        
+        // =====================================================================
+        // (7) ADVANCED: static modifier
+        // =====================================================================
         
         
         
