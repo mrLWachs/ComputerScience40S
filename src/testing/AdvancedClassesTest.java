@@ -265,16 +265,27 @@ public class AdvancedClassesTest
         Student clone2 = student1.clone();
         Teacher clone3 = teacher1.clone();
         
-        System.out.println("Person   : " + person1.toString());
+        System.out.println("Person  1: " + person1.toString());
         System.out.println("Clone   1: " + clone1.toString());
-        System.out.println("Student  : " + student1.toString());
+        System.out.println("Student 1: " + student1.toString());
         System.out.println("Clone   2: " + clone2.toString());
-        System.out.println("Teacher  : " + teacher1.toString());
+        System.out.println("Teacher 1: " + teacher1.toString());
         System.out.println("Clone   3: " + clone3.toString());
         
         // =====================================================================
         // (7) ADVANCED: static modifier
         // =====================================================================
+        
+        // Using a static variable: these are variables get instantiated "once" 
+        // and all objects "share" a reference to that same memory location 
+        // (means the "static" variable "belongs" to the class not the object).        
+        // We added a static variable to the Student class, and then outputted
+        // it for two different objects of the Student class, and you will 
+        // notice how we get the same output for each student instance as they 
+        // all "share" the same access to the same static variable ... 
+        
+        
+        
         
         
         
