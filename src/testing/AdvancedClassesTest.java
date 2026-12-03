@@ -284,8 +284,19 @@ public class AdvancedClassesTest
         // notice how we get the same output for each student instance as they 
         // all "share" the same access to the same static variable ... 
         
+        System.out.println("Total Student objects = " + student.total);
+        System.out.println("Total Student objects = " + rue.total);
+        System.out.println("Total Student objects = " + student1.total);
+        System.out.println("Total Student objects = " + student2.total);
+        System.out.println("Total Student objects = " + clone2.total);
         
-                
+        // The way static variables or static properties are usually accessed 
+        // is directly from a class reference not from an object reference. 
+        // For example...
+        
+        System.out.println("Total Student objects = " + Student.total);
+        
+        
         
         
         

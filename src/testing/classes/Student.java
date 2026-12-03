@@ -58,6 +58,8 @@ public class Student extends Person
         number = 1;                               // And we can still modify the
         gpa    = 0.0;                          // properties of this child class
         book   = new Book();   // Book class object associated with instantiated
+        // Change ("mutate") the static ("shared") property ("global variable")
+        total++;
     }
     
     /**
@@ -77,7 +79,8 @@ public class Student extends Person
         // Now set the properties of "this" (the Student) class...
         this.number = number;
         gpa         = 0.0;
-        book        = new Book();        
+        book        = new Book();     
+        total++;
     }
     
     /**
