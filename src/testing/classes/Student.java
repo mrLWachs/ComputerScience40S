@@ -27,6 +27,13 @@ public class Student extends Person
     public int number;      // Class properties (and inherited other properties) 
     public double gpa;
     
+    /**
+     * "static" property: the modifier word "static" simply means "shared" 
+     * meaning that ALL objects of this class share this ONE instance of this
+     * variable
+     */
+    public static int total;
+    
     
     /*
      * NOTE: If you do NOT write a default constructor within a class, The IDE 

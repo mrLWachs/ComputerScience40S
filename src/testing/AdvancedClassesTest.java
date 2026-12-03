@@ -285,8 +285,7 @@ public class AdvancedClassesTest
         // all "share" the same access to the same static variable ... 
         
         
-        
-        
+                
         
         
         
