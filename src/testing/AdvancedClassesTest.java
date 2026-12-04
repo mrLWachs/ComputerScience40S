@@ -3,7 +3,6 @@
 package testing;
 
 /** Required imports */
-import javax.swing.JOptionPane;
 import testing.classes.Person;
 import testing.classes.Student;
 import testing.classes.Teacher;
@@ -337,8 +336,31 @@ public class AdvancedClassesTest
         // (8) ADVANCED: protected modifier 
         // =====================================================================
         
+        // This modifier word like public and private changes the encapsulation 
+        // level or properties and methods. Like the modifier private - the 
+        // protected modifier word means the property can only be accessed and 
+        // changed within the class BUT can also be accessed by any children 
+        // (sub classes) of this class (this is also true of methods)
         
+        // The "protected" modifier means the "alive" property of the "Person"
+        // class cannot be accessed from the "AdvancedClassesTest" class
+        // because it is not related to the "Person" class through inheritance
+        // (it is only related through association or "has a")
+
+        // person.alive = false;
         
+        // Also, the "yelling()" method in the "Teacher" class is also a method 
+        // marked as "protected" which means that method cannot be called in 
+        // the "AdvancedClassesTest" class (as this class is only related 
+        // through association) and can only be called from classes (like the
+        // "MrWachs" class) that are related to the "Teacher" class through
+        // inheritance
+        
+        // teacher.yelling();
+        
+        // =====================================================================
+        // (9) ADVANCED: accessors and mutators
+        // =====================================================================
         
         
         
