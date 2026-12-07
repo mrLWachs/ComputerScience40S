@@ -362,7 +362,15 @@ public class AdvancedClassesTest
         // (9) ADVANCED: accessors and mutators
         // =====================================================================
         
-        
+        // These are the names given to two types of specific methods you can 
+        // write and are commonly written in other's code. Accessor - also known 
+        // as a "get" (or "getter") method, will always return a property value 
+        // that is being retrieved or "accessed" (usually one that is 
+        // encapsulated). Mutator - also known as a "set" (or "setter") method, 
+        // will always have a parameter(s) to modify (or "change") a property 
+        // value (often one that is encapsulated). Accessor / Mutators often 
+        // have error checking code so the properties can remain encapsulated 
+        // but still "used"
         
         
         

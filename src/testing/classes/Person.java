@@ -168,4 +168,43 @@ public class Person
         System.out.println("Boom!!!!!");
     }    
     
+    /**
+     * Accessor method (or "getter" method) that give you (or "reads") the 
+     * age of this person object (which is a private property of this class 
+     * which normally cannot be read outside the class). Sometimes you write a 
+     * accessor method so user outside the class can "read only" that property
+     * without the ability to change that property
+     * 
+     * @return the person's age (to "see" or "access" it)
+     */
+    public int getAge() {
+        return age;
+    }
+    
+    /**
+     * Another accessor method. Sometimes, we also write a "mutator" method to
+     * go with the accessor method. Sometimes we write a mutator without a  
+     * accessor.
+     * 
+     * @return the person's alive state
+     */
+    public boolean getAlive() {
+        return alive;
+    }
+    
+    /**
+     * Mutator method (or "setters") that 'changes' the encapsulated (protected)
+     * property of this person (which is a protected property of this class 
+     * which cannot be changed outside the class). Often programmers write error 
+     * checking code into mutator methods so the property cannot just be "set"
+     * to anything - but is error checked first
+     * 
+     * @param alive the new alive state to set (mutate) the property into
+     */
+    public void setAlive(boolean alive) {
+        // A programmer could potentially write error checking code here..
+        this.alive = alive;
+    }
+    
+    
 }
