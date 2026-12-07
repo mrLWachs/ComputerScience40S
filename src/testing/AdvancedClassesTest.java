@@ -372,10 +372,19 @@ public class AdvancedClassesTest
         // have error checking code so the properties can remain encapsulated 
         // but still "used"
         
+        // Calling an accessor (or getter) method on this object of the Person
+        // class (which is a private, encapsulated property)        
+        int age = person.getAge();        
+        System.out.println("Person age is " + age);   
         
+        // Now using the other (inherited) accessor method of a Teacher object
+        // which inherited the accessor method from its parent class        
+        System.out.println("Teacher alive is " + teacher.getAlive()); 
         
-        
-        
+        // Calling a mutator (or setter) method on this object's porperty
+        // (which is a protected property)          
+        teacher.setAlive(true);
+        System.out.println("Teacher alive is " + teacher.getAlive());
         
         
         
