@@ -3,8 +3,15 @@
 package testing;
 
 /** Required imports */
+import testing.classes.Athlete;
+import testing.classes.Doctor;
+import testing.classes.Husky;
+import testing.classes.Meeting;
+import testing.classes.MrWachs;
 import testing.classes.Person;
+import testing.classes.Piper;
 import testing.classes.Student;
+import testing.classes.Swashbuckler;
 import testing.classes.Teacher;
 
 
@@ -385,6 +392,38 @@ public class AdvancedClassesTest
         // (which is a protected property)          
         teacher.setAlive(true);
         System.out.println("Teacher alive is " + teacher.getAlive());
+        
+        // =====================================================================
+        // (10) ADVANCED: polymorphism
+        // =====================================================================
+        
+        // Is the idea that our code can adapt or change ("morph") to many 
+        // ("poly") different types of objects. For example, a method that can 
+        // take a class type as a parameter will accept all objects of that type
+        // - but also all children (sub-class) objects of that class as well
+        
+        // Instatiate (make an "instance" aka "object") of the classes...
+        Doctor       doctor       = new Doctor();
+        MrWachs      mrWachs      = new MrWachs();
+        Husky        husky        = new Husky();
+        Piper        piper        = new Piper();
+        Athlete      athlete      = new Athlete();
+        Swashbuckler swashbuckler = new Swashbuckler();
+        Meeting      meeting      = new Meeting();
+        // Intentially leaving out "HighSchool"
+        
+        // Output these new objects, the "toString()" method is automatically 
+        // called by System.out.println() so we can just pass the object itself
+        System.out.println(doctor);
+        System.out.println(swashbuckler);
+        System.out.println(mrWachs);
+        System.out.println(husky);
+        System.out.println(piper);
+        System.out.println(athlete);
+        
+        
+        
+        
         
         
         
