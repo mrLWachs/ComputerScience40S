@@ -2,9 +2,9 @@
 package testing.classes;
  
 /**
- * Meeting.java - description
+ * Meeting.java - represents a meeting of people
  *
- * @author YOUR NAME
+ * @author Mr. Wachs
  * @since Dec 8, 2026, 9:18:23 AM
  */
 public class Meeting 

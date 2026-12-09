@@ -2,9 +2,9 @@
 package testing.classes;
  
 /**
- * Piper.java - description
+ * Piper.java - represents a Piper HighSchool Student Person
  *
- * @author YOUR NAME
+ * @author Mr. Wachs
  * @since Dec 8, 2026, 9:18:04 AM
  */
 public class Piper extends HighSchool 

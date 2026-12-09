@@ -2,9 +2,9 @@
 package testing.classes;
  
 /**
- * MrWachs.java - description
+ * MrWachs.java - represents a MrWachs Teacher Person 
  *
- * @author YOUR NAME
+ * @author Mr. Wachs
  * @since Dec 8, 2026, 9:18:12 AM
  */
 public class MrWachs extends Teacher
@@ -24,6 +24,10 @@ public class MrWachs extends Teacher
      */
     public MrWachs() {
         super("Mr. Wachs");
+        // Here the "MrWachs" class default constructor is calling the parent
+        // (super) class super-constructor (and since no default constructor
+        // option is available in the super class) and passes the appropriate
+        // argument to that constructor's parameter
         
     }
      

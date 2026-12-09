@@ -2,9 +2,9 @@
 package testing.classes;
  
 /**
- * Husky.java - description
+ * Husky.java - represents a Husky HighSchool Student Person 
  *
- * @author YOUR NAME
+ * @author Mr. Wachs
  * @since Dec 8, 2026, 9:17:57 AM
  */
 public class Husky extends HighSchool

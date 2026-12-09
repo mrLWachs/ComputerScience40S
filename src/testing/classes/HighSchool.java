@@ -2,9 +2,9 @@
 package testing.classes;
  
 /**
- * HighSchool.java - description
+ * HighSchool.java - represents a high school student person.
  *
- * @author YOUR NAME
+ * @author Mr. Wachs
  * @since Dec 8, 2026, 9:17:51 AM
  */
 public class HighSchool extends Student

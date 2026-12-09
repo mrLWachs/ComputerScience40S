@@ -2,9 +2,9 @@
 package testing.classes;
  
 /**
- * Athlete.java - description
+ * Athlete.java - represents a Athlete Husky HighSchool Student Person.
  *
- * @author YOUR NAME
+ * @author Mr. Wachs
  * @since Dec 8, 2026, 9:18:49 AM
  */
 public class Athlete extends Husky

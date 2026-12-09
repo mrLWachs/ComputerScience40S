@@ -2,9 +2,9 @@
 package testing.classes;
  
 /**
- * Swashbuckler.java - description
+ * Swashbuckler.java - represents a Swashbuckler Person 
  *
- * @author YOUR NAME
+ * @author Mr. Wachs
  * @since Dec 8, 2026, 9:20:13 AM
  */
 public class Swashbuckler extends Person

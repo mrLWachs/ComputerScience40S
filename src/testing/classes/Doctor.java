@@ -2,9 +2,9 @@
 package testing.classes;
  
 /**
- * Doctor.java - description
+ * Doctor.java - represents a Doctor Person 
  *
- * @author YOUR NAME
+ * @author Mr. Wachs
  * @since Dec 8, 2026, 9:16:18 AM
  */
 public class Doctor extends Person
