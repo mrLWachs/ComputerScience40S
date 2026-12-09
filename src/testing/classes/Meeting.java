@@ -44,4 +44,22 @@ public class Meeting
         // objects/instances are yet in the array)
     }
     
+    /**
+     * Have a person attend this meeting (technically a mutator method, because
+     * it will modify the mutable array property of this class)
+     * 
+     * @param person a Person object to attend the meeting
+     */
+    public void attend(Person person) {
+        
+    }
+    
+    /**
+     * Hold the meeting for all members (technically this is a accessor method 
+     * because it "accesses" the encapsulated array property)
+     */
+    public void hold() {
+        
+    }
+    
 }
