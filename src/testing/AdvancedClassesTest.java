@@ -421,7 +421,8 @@ public class AdvancedClassesTest
         System.out.println(piper);
         System.out.println(athlete);
         
-        
+        meeting.attend(person);
+        meeting.hold();
         
         
         
