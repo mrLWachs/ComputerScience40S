@@ -76,7 +76,7 @@ public class Meeting
      */
     public void hold() {
         // Make a variable to hold a bunch of potential output data
-        String message = "Meeting is about to begin...\n\n";
+        String message = "Meeting is about to begin...\n";
          
         // Now we loop through the entire array ("traverse" means to travel to 
         // or visit every spot) from start (index zero) to the finish (index of 
@@ -116,8 +116,8 @@ public class Meeting
         }
         
         // Finally output that message
+        message += "\n\nMeeting is complete!";
         System.out.println(message);
-        
     }
     
 }
