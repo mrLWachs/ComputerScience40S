@@ -7,7 +7,7 @@ package testing.classes;
  * @author Mr. Wachs
  * @since Dec 8, 2026, 9:17:51 AM
  */
-public class HighSchool extends Student
+public abstract class HighSchool extends Student
 {
 
     /**
