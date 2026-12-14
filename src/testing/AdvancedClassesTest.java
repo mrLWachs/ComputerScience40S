@@ -421,10 +421,53 @@ public class AdvancedClassesTest
         System.out.println(piper);
         System.out.println(athlete);
         
+        // NOTE: in NetBeans, if you remove the argument from the method call
+        // of a method like "attend()" (meaning remove the word "person") and
+        // leave empty brackets and then with your cursor between the brackets, 
+        // you press CTRL + SPACEBAR, NetBeans will show you all the potential 
+        // arguments that are valid for this method (up to a line)
+        
+        // Have person objects (instances of the Person class) and all 
+        // children objects (classes that inherit from Person) will attend
+        // the meeting - through the concept of polymorphism
         meeting.attend(person);
+        meeting.attend(student);
+        meeting.attend(teacher);        
+        meeting.attend(doctor);
+        meeting.attend(swashbuckler);
+        meeting.attend(mrWachs);
+        meeting.attend(husky);
+        meeting.attend(piper);
+        meeting.attend(athlete);
+        
         meeting.hold();
         
+        // =====================================================================
+        // (11) ADVANCED: enhanced for loop
+        // =====================================================================
         
+        // In the Meeting class the hold() method, demonstrates the use of an 
+        // enhanced for loop. This is an alternative (not needed) way to 
+        // implement a for loop. It can be used with arrays (of objects) and 
+        // collections (next unit). IDEs (like NetBeans) can often write this 
+        // loop for you with CTRL + SPACE after writing "for" or type "fore" 
+        // and tab (and are often suggested to be used with the "light bulb").
+        // It should be "read" as "for every item in items...". It do not have 
+        // a counter variable, automatically "knows" where to start and stop 
+        // looping (to match the collection/array) and automatically advances 
+        // each time through the loop 
+        
+        // Here is a simple example of the enhanced for loop....................        
+        // String[] dogs = { "Golden Retriever", "German Shapard", "Poodle",
+        //                   "Husky", "Bulldog", "Pug", "Irish Wolfhound"};        
+        // TRADITIONAL FOR loop: would be.......................................
+        // for (int i = 0; i < dogs.length; i++) {
+        //     System.out.println(dogs[i]);
+        // }        
+        // ENHANCED FOR loop: would look like...................................
+        // for (String dog : dogs) {
+        //     System.out.println(dog);
+        // }
         
         
         
