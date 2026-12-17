@@ -5,6 +5,7 @@ package testing;
 /** Required imports */
 import testing.classes.Athlete;
 import testing.classes.Doctor;
+import testing.classes.HighSchool;
 import testing.classes.Husky;
 import testing.classes.Meeting;
 import testing.classes.MrWachs;
@@ -472,7 +473,6 @@ public class AdvancedClassesTest
         // =====================================================================
         // (12) ADVANCED: Abstraction
         // =====================================================================
-        
         
         
         

@@ -2,7 +2,15 @@
 package testing.classes;
  
 /**
- * HighSchool.java - represents a high school student person.
+ * HighSchool.java - represents a high school student person. This class was 
+ * later marked as a "abstract class" by adding the "abstract" modifier word 
+ * to the class signature line (below). An abstract class is a class which 
+ * cannot be instantiated – in other words, you define it as a class but cannot 
+ * use it to create an object. The purpose of doing this is to create a class 
+ * which acts as a parent class (base class) for subclasses (child classes) but 
+ * will not be needed to be instantiated in itself – it must be extended and 
+ * its methods implemented. Once you have a abstract class, you can create 
+ * abstract methods within the abstract class
  *
  * @author Mr. Wachs
  * @since Dec 8, 2026, 9:17:51 AM
