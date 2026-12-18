@@ -526,7 +526,28 @@ public class AdvancedClassesTest
         // interface (these classes "follow the rules" of the interface ("the 
         // set of rules").
         
-        
+        Athlete jock = new Athlete();                       // Create an athlete
+        jock.setOpponent("Piper");                           // Set our opponent 
+        for (int round = 1; round <= 4; round++) {        // Compete in 4 rounds
+            System.out.println("Round " + round + "...");
+            if (jock.haveYouGotItSigned()) {               // Check if can play?
+                if (round < 4) {
+                    jock.score("Havoc");                          // Play hockey
+                    jock.score("Havoc");                          // Score goals
+                    jock.score("Piper");
+                    jock.endOfPeriod(round);                // See the scores...
+                }
+                else {
+                    System.out.println("Hockey is over, time to iron!!!");
+                    jock.rollCheese(100);              // Play Cheese Rolling
+                    jock.bottomOfHill();
+                }
+            }
+            else {
+                jock.sign();                            // Sign so they can play
+            }
+        }
+        if (jock.didIWin()) jock.consume(ccp);   // Check if we won/celebrate
         
         
         
