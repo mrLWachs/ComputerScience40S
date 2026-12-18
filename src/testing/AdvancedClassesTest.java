@@ -3,7 +3,9 @@
 package testing;
 
 /** Required imports */
+import testing.classes.Apple;
 import testing.classes.Athlete;
+import testing.classes.ChocolateCoveredPistachio;
 import testing.classes.Doctor;
 import testing.classes.HighSchool;
 import testing.classes.Husky;
@@ -474,15 +476,55 @@ public class AdvancedClassesTest
         // (12) ADVANCED: Abstraction
         // =====================================================================
         
+        // Abstraction is the quality of dealing with ideas rather than events.
+        // Like black box programming, is a process of hiding the implementation 
+        // details from the user – in Java, abstraction is achieved using 
+        // abstract classes (and Interfaces which we will study next). 
+        // Abstraction lets you focus on WHAT the object does instead of HOW it 
+        // does it. In Java,  an abstract class is a class which cannot be 
+        // instantiated – in other words, you define it as a class but cannot 
+        // use it to create an object. The purpose of doing this is to create a 
+        // class which acts as a parent class (base class) for subclasses 
+        // (child classes) but will not be needed to be instantiated in itself 
+        // – it must be extended and its methods implemented. To create an 
+        // abstract class, add the abstract modifier keyword in the class 
+        // definition, and once you have a abstract class, you can create 
+        // abstract methods within the abstract class. For example:
         
+        // HighSchool highSchool = new HighSchool();      // Cannot instantiate!
+        // Food food = new Food();
         
+        // Instantiate objects from the child classes (Apple and Chocolate 
+        // Covered Pistachio) of the abstract class (Food) and using the 
+        // abstract methods (that were made 'concrete') in those classes
         
+        Apple apple = new Apple();
+        ChocolateCoveredPistachio ccp = new ChocolateCoveredPistachio();
         
+        apple.smell(2);
+        ccp.smell(1);
         
+        // Call the polymorphic method which accepts the abstract object (Food)
+        // as an argument. Since the abstract class cannot be instantiated,
+        // only children objects from the abstract class can be arguments
+        // (in other words, apple and steak instances)
         
+        mrWachs.consume(apple);
+        mrWachs.consume(ccp);
         
+        // =====================================================================
+        // (14) ADVANCED: Interfaces
+        // =====================================================================
         
-        
+        // Interface can be thought of "as a set of rules" - like a class, but 
+        // only contains method signatures. They are like abstract methods - but
+        // you don't have to use the word 'abstract' inside interfaces with 
+        // method signatures (they are always abstract). Like abstract classes,
+        // interfaces cannot be instantiated (made into objects like
+        // Sports sports = new Sports(); ). Alos like an abstract class, 
+        // interfaces are "used" by 'child' like classes that 'implement' the 
+        // interface (these classes "follow the rules" of the interface ("the 
+        // set of rules").
         
         
         

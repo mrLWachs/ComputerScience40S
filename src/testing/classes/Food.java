@@ -56,7 +56,7 @@ public abstract class Food
      * @return The output of how eating this "food" item went
      */
     public String eat(int seconds) {
-        if (hasSpoiled()) {
+        if (hasSpoiled() == false) {
             return "Do not eat!";
         }
         else {
