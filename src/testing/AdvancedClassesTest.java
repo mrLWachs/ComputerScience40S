@@ -3,11 +3,15 @@
 package testing;
 
 /** Required imports */
+import javax.swing.JOptionPane;
 import testing.classes.Apple;
 import testing.classes.Athlete;
+import testing.classes.Box;
 import testing.classes.ChocolateCoveredPistachio;
 import testing.classes.Doctor;
+import testing.classes.Food;
 import testing.classes.HighSchool;
+import testing.classes.House;
 import testing.classes.Husky;
 import testing.classes.Meeting;
 import testing.classes.MrWachs;
@@ -549,11 +553,148 @@ public class AdvancedClassesTest
         }
         if (jock.didIWin()) jock.consume(ccp);   // Check if we won/celebrate
         
+        // =====================================================================
+        // (15) ADVANCED: Generics
+        // =====================================================================
         
+        // Generics are a way to work with non-specific data types through 
+        // generic methods and generic classes. Instead of over-loading methods 
+        // or having a defined data type in the class, the generic acts as a 
+        // "placeholder" for what will later be defined. To use generics, type 
+        // < T > with any single letter in the brackets (which will later be 
+        // replaced with the actual data type). Generics work on any class 
+        // level data type. A generic is defined as a characteristic of or 
+        // relating to a class or group of things that is not specific. In Java,
+        // we can use generic methods and generic classes
         
+        // Let us start by creating simple ("primitive") data types 
+        boolean b = true;
+        char    c = 'a';
+        int     i = 0;
+        double  d = 3.14;
         
+        // Now use the primatives with a more complex data type (class) called 
+        // a 'wrapper' class from the primatives and use the constructor methods
+        // of those wrapper classes passing the primatives through the 
+        // constructor methods. A wrapper class in Java is a class whose object
+        // 'wraps' or contains a primitive data type. Essentially, they allow 
+        // primitive types to be treated as objects. The wrapper classes provide
+        // several useful utility methods for converting between data types and 
+        // performing operations (e.g., Integer.parseInt() to convert a String 
+        // to an int. Autoboxing: is the automatic conversion that the Java 
+        // performs from a primitive type to its corresponding wrapper class 
+        // object (e.g. Integer obj = 100;). Unboxing: is the reverse process, 
+        // where Java automatically converts a wrapper class object back to its 
+        // corresponding primitive type (e.g. int num = obj; the Integer object
+        // obj is automatically converted back to an int value)
+        Boolean   bool      = new Boolean(b);
+        Character character = new Character(c);
+        Integer   integer   = new Integer(i);
+        Double    doub      = new Double(d);
+        
+        // Also String (which was always 'complex' using the captial 'S' to 
+        // declare it) and its constructor method (usually not needed)..
+        String string1 = new String("string");
+        
+        // Also creating (instantiating) other class level objects
+        JOptionPane joptionpane = new JOptionPane();
+        Athlete mike = new Athlete("Michael Wheeler");
+        
+        // We have 7 different class level objects (instances of a class) and 
+        // we are going to output these 7 different objects using ONE method... 
+        // a 'generic' method        
+        output(bool);
+        output(character);
+        output(integer);
+        output(doub);
+        output(string1);
+        output(joptionpane);
+        output(mike);
+        
+        // We can even pass the method an "annoyomous" object
+        output(new Object());
+        
+        // Generic class objects are not normally created this way...
+        // Box box = new Box(bool);
+        // Instead...
+        
+        // When using a class with a generic inside of it, and that
+        // class is being instantiated (creating an object), then 
+        // you define what type the generic is by using the angle 
+        // brackets "< >" with the data type (which must be a 
+        // 'class' type not a primitive) inside the brackets beside 
+        // the class name on the left hand side of the equals sign. 
+        // This is repeated on the right hand side of the equals 
+        // sign as well (but you can leave these angle brackets 
+        // empty - which is called the "diamond") before the round 
+        // brackets of the constructor method.
+        
+        Box<Boolean>     box1 = new Box<>(bool);
+        Box<Character>   box2 = new Box<>(character);
+        Box<Integer>     box3 = new Box<>(integer);
+        Box<Double>      box4 = new Box<>(doub);
+        Box<String>      box5 = new Box<>(string1);
+        Box<JOptionPane> box6 = new Box<>(joptionpane);
+        Box<Athlete>     box7 = new Box<>(mike);
+        
+        // Peek in all the boxes..  
+        box1.peek();
+        box2.peek();
+        box3.peek();
+        box4.peek();
+        box5.peek();
+        box6.peek();
+        box7.peek();
+        
+        // Open all the boxes...        
+        Boolean     newBoolean    = box1.open();
+        Character   newCharacter  = box2.open();
+        Integer     newInteger    = box3.open();
+        Double      newDouble     = box4.open();
+        String      newString     = box5.open();
+        JOptionPane newOptionPane = box6.open();
+        Athlete     newAthlete    = box7.open();
+        
+        // Output all the newly returned data type objects...
+        output(newBoolean);
+        output(newCharacter);
+        output(newInteger);
+        output(newDouble);
+        output(newString);
+        output(newOptionPane);
+        output(newAthlete);
+        
+        // OPTIONAL: does not need to be in your submitted example..............
+        House<MrWachs,Meeting> house = new House<>();
+        // Associate the objects that match with the generics
+        house.homeOwner = mrWachs;
+        house.contents = meeting;
+        // Create an array of Food objects
+        Food[] fridge = { apple, ccp };
+        // Test our generic method
+        house.party(fridge);
+          
         System.out.println("Completed learning Advanced Classes!");
     }
-    
 
+    /**
+     * Outputs a generic item with information about the data type. Generic
+     * methods use 'generic' references rather than specific references. You do
+     * not define the data type (the parameter) when the method is created. 
+     * Instead of defining the data type, a set of angle brackets "< >" is used 
+     * with a single letter (usually capital "T") inside which acts as a 
+     * 'placeholder' for the data type which will be defined in the argument 
+     * when the method is later called
+     * 
+     * @param <T> the generic type used
+     * @param item the item to output
+     */
+    private static <T> void output(T item) {
+        String text = "Generic output: ";
+        text += item.getClass().getSimpleName();
+        text += ", Hash code: " + item.hashCode();
+        text += ", To String: " + item.toString();  
+        System.out.println(text);
+    }
+    
 }
